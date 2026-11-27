@@ -17,7 +17,7 @@ Earth has visible continents, Jupiter has its gas bands, and the sun pulses with
 ˚₊‧・Live Preview
 ♡・The solar system deserves to be seen in motion.
 
-[Click here to explore the solar system](https://cznm.github.io/code-solar-system/)
+[Click here to explore the solar system]((https://cznm.github.io/code-solar-system/))
 
 ୨୧・Features
 - ♡ A solar system constructed from thousands of coloured code characters
